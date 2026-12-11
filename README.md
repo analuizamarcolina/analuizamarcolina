@@ -7,7 +7,7 @@
 
 Sou uma profissional 360: passei anos liderando vendas e hoje construo os produtos que vendo, usando IA como time de engenharia.
 
-Fui CEO e builder da **CannHub**, uma plataforma de cannabis medicinal que levei a produção com mais de 2.100 commits. Hoje sou **CRO e cofundadora da LP Digital Hive**, onde respondo por receita, oferta e go-to-market.
+Fui CEO e builder da **CannHub**, uma plataforma de cannabis medicinal que levei a produção com mais de 2.100 commits. Fui **CRO e cofundadora da LP Digital Hive**.
 
 **Como eu trabalho:** defino produto, arquitetura e regras de segurança e compliance, e orquestro agentes de IA (Claude Code) para implementar, testar e documentar. A maior parte dos meus commits é feita em coautoria com IA, e isso é uma escolha de método.
 
